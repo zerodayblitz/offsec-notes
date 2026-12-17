@@ -8,9 +8,6 @@
 
 This repository is dedicated to documenting my work while preparing for offensive security certifications. Expect CTF writeups, tool development, lab notes and more.
 
-> [!NOTE]
-> All labs and CTFs documented here were done in authorized environments provided by [INE](https://ine.com/) and or [TryHackMe](https://tryhackme.com/).
-
 ## Certifications
 
 - **[INE Junior Penetration Tester (eJPT)](https://ine.com/security/certifications/ejpt-certification)** (in progress)
@@ -41,4 +38,6 @@ Each writeup in `ejpt/writeups/` follows the same outline:
 4. **Dead ends:** what failed and what fixed it
 5. **Takeaways:** what I'd do differently
 
-Writeups cover the method, not the answers.
+
+> [!NOTE]
+> All labs and CTFs documented here were done in authorized environments provided by [INE](https://ine.com/) and or [TryHackMe](https://tryhackme.com/).
